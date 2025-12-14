@@ -1,0 +1,51 @@
+/* WRAPPER */
+.status-form-control {
+  margin-top: 10px;
+}
+
+/* SELECT BOX GLASS EFFECT */
+.status-select {
+  background: rgba(255, 255, 255, 0.25) !important;
+  backdrop-filter: blur(8px) !important;
+  border-radius: 15px !important;
+  color: #fff !important;
+}
+
+/* Border + shadow */
+.status-select .MuiOutlinedInput-notchedOutline {
+  border-color: rgba(255, 255, 255, 0.4) !important;
+}
+
+.status-select:hover .MuiOutlinedInput-notchedOutline {
+  border-color: rgba(164, 179, 255, 0.8) !important;
+  box-shadow: 0 0 8px rgba(164, 179, 255, 0.5) !important;
+}
+
+/* Focus effect */
+.status-select.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #a4b3ff !important;
+  box-shadow: 0 0 10px rgba(164, 179, 255, 0.8) !important;
+}
+
+/* DROPDOWN MENU */
+.MuiPaper-root {
+  background: rgba(40, 40, 40, 0.85) !important;
+  backdrop-filter: blur(10px) !important;
+  border-radius: 15px !important;
+}
+
+.MuiMenuItem-root {
+  color: #fff !important;
+  padding: 12px 18px !important;
+}
+
+.MuiMenuItem-root:hover {
+  background: rgba(255, 255, 255, 0.15) !important;
+}
+.todo-status .MuiPaper-root.MuiPaper-elevation.MuiPaper-rounded.MuiPaper-elevation8.MuiPopover-paper.MuiMenu-paper.css-1tktgsa-MuiPaper-root-MuiPopover-paper-MuiMenu-paper {
+  background: rgba(255, 255, 255, 0.15) !important;
+   margin-top: 13px;
+}
+.todo-status {
+  margin-left: 54px !important;
+}

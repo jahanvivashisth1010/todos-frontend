@@ -1,0 +1,28 @@
+.todos{
+  margin: auto;
+  border: 1px solid transparent;
+  width: 70%;
+  /* box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px; */
+}
+
+.todos .css-sc8y68-MuiInputBase-root-MuiOutlinedInput-root-MuiSelect-root {
+  font-family: math;
+  font-weight: 400;
+  font-size: 1.2rem;
+  line-height: 1.4375em;
+  letter-spacing: 0.00938em;
+  color: black;
+  box-sizing: border-box;
+  position: relative;
+  cursor: text;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  position: relative;
+  border-radius: 4px;
+}

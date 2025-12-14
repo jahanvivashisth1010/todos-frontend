@@ -1,0 +1,40 @@
+.todo-item{
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+      /* justify-content: space-between; */
+  padding: 10px 0px;
+  margin: 12px 0px;
+  background-color: lightgray;
+}
+.delete-btn {
+  border: none;
+  background: transparent;
+  color: #af0c0c;
+  cursor: pointer;
+  font-size: 30px;
+  transition: transform 0.2s;
+}
+
+.delete-btn:hover {
+  transform: scale(1.2);
+
+}
+.todo-description {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding:20px;
+    width: 75%;
+    justify-content: space-between;
+}
+.todocreationdate {
+  width: 25%;
+  text-align: center;
+}
+.todo-title {
+  width: 50%;
+  flex-wrap: wrap;
+  font-family: math;
+}

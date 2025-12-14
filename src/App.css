@@ -1,0 +1,17 @@
+.todos-banner{
+  background-image: url('./assets/images/todosbackground.jpg');
+  height: 100%;
+  background-size: cover;
+}
+h1.title {
+  text-align: center;
+  font-family: math;
+  margin: 0;
+  color: white;
+}
+
+h3.punchline {
+  text-align: center;
+  font-family: math;
+  color: white;
+}

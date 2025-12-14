@@ -1,0 +1,120 @@
+.todo-form-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.todo-form-card {
+      width: 70%;
+  padding: 30px 35px;
+
+  /* GLASS EFFECT */
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  /* SHADOW */
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+
+  /* ANIMATION */
+  transform: translateY(0);
+  transition: all 0.35s ease;
+}
+
+.todo-form-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+}
+
+/* INPUTS */
+.new-todo-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.new-expense__control label {
+  color: white;
+  font-weight: 600;
+  margin-bottom: 5px;
+  
+}
+
+/* INPUT STYLE */
+.new-expense__control input,
+.new-expense__control select {
+padding: 12px 14px;
+  font-size: 25px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.25);
+  color: #fff;
+  backdrop-filter: blur(6px);
+  transition: all 0.3s ease;
+  width: 100%;
+  margin-top: 17px;
+}
+
+.new-expense__control input:focus,
+.new-expense__control select:focus {
+  outline: none;
+  border-color: #a4b3ff;
+  box-shadow: 0 0 8px rgba(164, 179, 255, 0.7);
+}
+
+/* BUTTON */
+.new-expense__actions button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px 0;
+  background: linear-gradient(135deg, #555556, #9398c1);
+  color: white;
+  font-size: 17px;
+  border: none;
+  border-radius: 15px;
+  cursor: pointer;
+  box-shadow: 0 5px 20px rgb(36 36 38 / 40%);
+  transition: 0.3s ease;
+}
+
+.new-expense__actions button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(91, 110, 245, 0.6);
+}
+.new-expense__control {
+   margin-bottom: 10px;
+   display: flex;
+      flex-direction: column;
+        width: 100%;
+}
+.new-expense__input {
+  width: 100%;
+}
+.new-expense__input .todo-status {
+  margin-top: 10px;
+}
+
+.new-expense__input .css-sc8y68-MuiInputBase-root-MuiOutlinedInput-root-MuiSelect-root {
+  font-family: math;
+  font-weight: 400;
+  font-size: 1.2rem;
+  line-height: 1.4375em;
+  letter-spacing: 0.00938em;
+  color: white;
+  box-sizing: border-box;
+  position: relative;
+  cursor: text;
+  display: -webkit-inline-box;
+  display: -webkit-inline-flex;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  position: relative;
+  border-radius: 4px;
+}

@@ -1,0 +1,14 @@
+
+.todo-creation {
+  font-family: math;
+  margin: auto;
+  width: 50%;
+  border: 1px solid black;
+  padding: 20px;
+  background-color: #222;
+  color: #eee;
+  font-family: 'Permanent Marker', cursive;
+  padding: 20px;
+  border: 5px solid #5a4b3d;
+  box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.5);
+}
